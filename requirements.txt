@@ -1,0 +1,23 @@
+# Apache Jira Scraper for LLM Training Data
+# Python dependencies
+
+# Core dependencies
+requests>=2.31.0
+urllib3>=2.0.0
+
+# Utility libraries
+python-dateutil>=2.8.2
+
+# Optional: Data analysis and validation
+# pandas>=2.0.0
+# jsonschema>=4.0.0
+
+# Optional: Better progress bars
+# tqdm>=4.65.0
+
+# Development dependencies (install with: pip install -r requirements-dev.txt)
+# pytest>=7.4.0
+# pytest-cov>=4.1.0
+# black>=23.0.0
+# flake8>=6.0.0
+# mypy>=1.4.0
